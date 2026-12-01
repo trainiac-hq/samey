@@ -1,0 +1,7 @@
+name = "parser"
+version = "1.0.0"
+target = "javascript"
+
+[dependencies]
+gleam_stdlib = "1.2.0"
+glance = "7.0.0"

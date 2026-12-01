@@ -1,0 +1,8 @@
+{
+	"used": [
+		{
+			"files": ["test/glance/entry.js", "test/glance/src/**"],
+			"by": "test/glance/build.ts builds them into what the tests compare with"
+		}
+	]
+}
